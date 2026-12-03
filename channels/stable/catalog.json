@@ -2,10 +2,57 @@
   "schemaVersion": 1,
   "product": "fatora",
   "channel": "stable",
-  "generatedAtUtc": "2026-12-03T02:32:46.533Z",
+  "generatedAtUtc": "2026-12-03T19:04:41.208Z",
   "supportUrl": "https://t.me/ahmed_mabrouk10",
   "supportContact": "ahmed.mabrouk.dev@gmail.com | Telegram: @ahmed_mabrouk10",
   "releases": [
+    {
+      "version": "1.0.3",
+      "commitSha": "ea8179897c4550bae7608c95f906b2eea1f64891",
+      "platform": "windows",
+      "arch": "x86_64",
+      "channel": "stable",
+      "status": "available",
+      "publishedAtUtc": "2026-12-03T19:04:41.208Z",
+      "updateType": "normal",
+      "minCompatibleVersion": null,
+      "deadlineUtc": null,
+      "notes": {
+        "ar": {
+          "title": "تحديث المحاسبة المتقدمة، ضريبة القيمة المضافة، كشف حساب الموردين، والترخيص",
+          "features": [
+            "تفعيل منظومة ضريبة القيمة المضافة الكاملة (المدخلات والمخرجات) في المبيعات والمشتريات والمرتجعات والاستبدال مع إعدادات النسبة والأسعار الشاملة للضريبة",
+            "إضافة التقارير المالية الكاملة: ميزان المراجعة، الميزانية العمومية، دفتر اليومية مع البحث، وملخص ضريبة القيمة المضافة",
+            "إضافة كشف حساب الموردين التفصيلي ودعم وحدات التعبئة المتعددة في فواتير المبيعات والمشتريات",
+            "إضافة تبويب الترخيص والتفعيل داخل الإعدادات وتوحيد هوية Fatora ERP مع نافذة سطح مكتب أوسع"
+          ],
+          "fixes": [
+            "تشديد دقة المحاسبة والخزينة: توحيد إشارات المصروفات ومنع السحب على المكشوف وعزل الرصيد السابق للعميل عن متبقي الفاتورة ومنع الآجل للعميل النقدي",
+            "تحسين معالجة الرواتب والسلف وتسوية الصيانة وفروق الجرد وإغلاق الفترة المالية مع تغطية اختبارات شاملة"
+          ]
+        },
+        "en": {
+          "title": "Advanced Accounting, Full VAT Engine, Supplier Statements & Licensing",
+          "features": [
+            "Full Input & Output VAT engine across Sales, Purchases, Returns, and Exchanges with configurable VAT rate and tax-inclusive pricing",
+            "Added comprehensive Financial Reports: Trial Balance, Balance Sheet, searchable Journal Entries ledger, and VAT Summary",
+            "Added detailed Supplier Account Statement and multi-unit pack support in Sales & Purchases",
+            "Added License & Activation settings tab and unified Fatora ERP branding with improved desktop window dimensions"
+          ],
+          "fixes": [
+            "Hardened accounting & treasury controls: symmetric rounding, unified outflow signs, overdraft protection, isolated previous customer balance, walk-in credit blocking, and credit limit enforcement",
+            "Improved payroll/advance FIFO deductions, maintenance commission accounting, stock count variance posting, and period rollover with full audit regression tests"
+          ]
+        }
+      },
+      "artifact": {
+        "fileName": "Fatora_1.0.3_x64-setup.exe",
+        "url": "https://github.com/BegoTools/BegoTools-Fatora-Releases/releases/download/v1.0.3/Fatora_1.0.3_x64-setup.exe",
+        "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWW5DTHFTbThYZ3BzVnRkaFhCS2x1NGtVTDNndzN6aS9IM1crMTZOc1dqMGxUL2Q0djVkdkFhcS8rTktZdGNUZTZobVNmcUNRL1E3eURNRHVGeDlqNmNRTHBXbjlOWHdFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzI0Njc2CWZpbGU6RmF0b3JhXzEuMC4zX3g2NC1zZXR1cC5leGUKak9mOWgxVVZUdHo1VWErQlVISTZKb084K3haQWlVK0ZHM2g2VWR0VWlsSU91Z1NnLzNCc1JtbnhyRmtESklmS2I2S2RZbUVqR0R1QURRT0VtaC9KQVE9PQo=",
+        "sha256": "aa5a41de6ea37616d43888e67eb2526134a4eff95697940ac666d8b58375b221",
+        "sizeBytes": 5170829
+      }
+    },
     {
       "version": "1.0.2",
       "commitSha": "a5dfec8bb70e1d916aa19f00ba11e1d1ce5cd432",

@@ -1,11 +1,11 @@
 {
-  "version": "1.0.2",
-  "notes": "Live Support Chat, Multi-Provider AI Assistant & Close Backup Reminder / تحديث دردشة الدعم الفني، المساعد الذكي متعدد النماذج، والنسخ الاحتياطي عند الإغلاق",
-  "pub_date": "2026-12-03T02:32:46.533Z",
+  "version": "1.0.3",
+  "notes": "Advanced Accounting, Full VAT Engine, Supplier Statements & Licensing / تحديث المحاسبة المتقدمة، ضريبة القيمة المضافة، كشف حساب الموردين، والترخيص",
+  "pub_date": "2026-12-03T19:04:41.208Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWW5DTHFTbThYZ2dhRWZ6eDJJYjRNQ3VpRGYzRWVUYkhxUStURk56RzBtVFBsSHhKaEVwQjg0cGRLWC9YN2pOQ2dBdlQ1ZE80MFFoZjNpN0xFaWdtMGxISWVKYXIxa2dvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjY1MTYwCWZpbGU6RmF0b3JhXzEuMC4yX3g2NC1zZXR1cC5leGUKZXVYTVRrbTFkdDNpUThmR2tVSUxkK2hpWUdKSStsc01FSDZrYkQ4cmxaMFEyd1AzZG9paHp5bkEzYkVad1h3U0xkdk45OHF6dHVFOFhDTUlUT1A5Q3c9PQo=",
-      "url": "https://github.com/BegoTools/BegoTools-Fatora-Releases/releases/download/v1.0.2/Fatora_1.0.2_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWW5DTHFTbThYZ3BzVnRkaFhCS2x1NGtVTDNndzN6aS9IM1crMTZOc1dqMGxUL2Q0djVkdkFhcS8rTktZdGNUZTZobVNmcUNRL1E3eURNRHVGeDlqNmNRTHBXbjlOWHdFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzI0Njc2CWZpbGU6RmF0b3JhXzEuMC4zX3g2NC1zZXR1cC5leGUKak9mOWgxVVZUdHo1VWErQlVISTZKb084K3haQWlVK0ZHM2g2VWR0VWlsSU91Z1NnLzNCc1JtbnhyRmtESklmS2I2S2RZbUVqR0R1QURRT0VtaC9KQVE9PQo=",
+      "url": "https://github.com/BegoTools/BegoTools-Fatora-Releases/releases/download/v1.0.3/Fatora_1.0.3_x64-setup.exe"
     }
   }
 }
