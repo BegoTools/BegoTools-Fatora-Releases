@@ -2,10 +2,51 @@
   "schemaVersion": 1,
   "product": "fatora",
   "channel": "stable",
-  "generatedAtUtc": "2026-12-03T19:57:39.511Z",
+  "generatedAtUtc": "2026-12-03T20:29:02.678Z",
   "supportUrl": "https://t.me/ahmed_mabrouk10",
   "supportContact": "ahmed.mabrouk.dev@gmail.com | Telegram: @ahmed_mabrouk10",
   "releases": [
+    {
+      "version": "1.0.5",
+      "commitSha": "dfb06e2bb4500ff5a4d2f6438d40022b73e09af9",
+      "platform": "windows",
+      "arch": "x86_64",
+      "channel": "stable",
+      "status": "available",
+      "publishedAtUtc": "2026-12-03T20:29:02.678Z",
+      "updateType": "normal",
+      "minCompatibleVersion": null,
+      "deadlineUtc": null,
+      "notes": {
+        "ar": {
+          "title": "دعم رفع جميع الملفات للمساعد الذكي وإصلاح تصفير بيانات الشركة بالكامل",
+          "features": [
+            "ترقية المساعد الذكي لاستقبال وتحليل جميع أنواع الملفات (PDF، Excel، CSV، Word DOCX، الملفات النصية، الصور، والملفات المضغوطة) بالسحب والإفلات أو الإرفاق المتعدد من الدردشة أو شريط الصفحات",
+            "نافذة تأكيد واضحة وآمنة لزر «تصفير كل البيانات» في الإعدادات مع خيار الإبقاء على بيانات الشركة وتصميم الفاتورة"
+          ],
+          "fixes": [
+            "إصلاح زر «تصفير كل البيانات» ليحذف بيانات الشركة بالكامل محليًا وعلى قاعدة البيانات السحابية Supabase بشكل متزامن ومؤكد دون عودة البيانات القديمة بعد إعادة التحميل مع الحفاظ التام على ترخيص الفريق وحسابات الدخول"
+          ]
+        },
+        "en": {
+          "title": "Universal AI File Uploads & Reliable Company Database Reset",
+          "features": [
+            "Upgraded AI Assistant to accept and analyze all file types (PDF, Excel, CSV, Word DOCX, text/JSON, images, and archives) via drag-and-drop or multi-attach in both AI Chat and inline page assistant",
+            "Added safe in-app confirmation modal for Reset All Data with option to preserve company profile and invoice design"
+          ],
+          "fixes": [
+            "Fixed Reset All Data to atomically wipe both local storage and Supabase cloud team_data before completing, preventing stale cloud data from reappearing while safely preserving team licenses and user accounts"
+          ]
+        }
+      },
+      "artifact": {
+        "fileName": "Fatora_1.0.5_x64-setup.exe",
+        "url": "https://github.com/BegoTools/BegoTools-Fatora-Releases/releases/download/v1.0.5/Fatora_1.0.5_x64-setup.exe",
+        "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWW5DTHFTbThYZ3FhMUFVK1d1Z2lYbEtMZHBlenYxL3RzWkFkb0cwbFEwU1YyTjRVTExucEdScGF2dXQrbWNKOGVVekdUaFlhM1VrSEZJVjZtbFovM2JhelRvMHRPOFFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzI5NzI2CWZpbGU6RmF0b3JhXzEuMC41X3g2NC1zZXR1cC5leGUKRVNEdUFJUjBsK01VbW1zTFBzdWNJcTl6aStUcnhrZGw2RGpXdGJ6T0JqK05kZ0NUMzgzc2VrQTFLL1E0T3Y2SXhINTlFcDdQbkFSSEczWlNNMmtnQmc9PQo=",
+        "sha256": "33aabbc72ec9553224657d9e8f80f8ba59e47ce51e4d0f88c8e6fcdca1b4b264",
+        "sizeBytes": 5207216
+      }
+    },
     {
       "version": "1.0.4",
       "commitSha": "08838e2cceb99f2e82163c80967d11c59e102878",

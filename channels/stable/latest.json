@@ -1,11 +1,11 @@
 {
-  "version": "1.0.4",
-  "notes": "Cloud Licensing, Team-Wide Lifetime Activation & Instant Update Alerts / تحديث نظام التراخيص السحابي، تفعيل الفرق بالكامل، وإشعارات التحديث الفورية",
-  "pub_date": "2026-12-03T19:57:39.511Z",
+  "version": "1.0.5",
+  "notes": "Universal AI File Uploads & Reliable Company Database Reset / دعم رفع جميع الملفات للمساعد الذكي وإصلاح تصفير بيانات الشركة بالكامل",
+  "pub_date": "2026-12-03T20:29:02.678Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWW5DTHFTbThYZ3VsamdkbHo1cmlCZXlxS0R2d0N1Rk0ycnF1SHpmV09ha0tpZGEwVGYxazZTSGc4WkE5VUdNSWxERXRrTGQxd1pxYjdHMERMOURqMWpMRCtHZENWT0FnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzI3ODUzCWZpbGU6RmF0b3JhXzEuMC40X3g2NC1zZXR1cC5leGUKM1VMZEtuZ1BEczByejBQbEVxT3grRWpvMEtvWGVNVkJiRnZWb1U0eHI4UHA3RUV6d3k5U2Q3anBsY28yQnRLUTRmUWpHSWtSRC9LbFpUaEhVRW1tQUE9PQo=",
-      "url": "https://github.com/BegoTools/BegoTools-Fatora-Releases/releases/download/v1.0.4/Fatora_1.0.4_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWW5DTHFTbThYZ3FhMUFVK1d1Z2lYbEtMZHBlenYxL3RzWkFkb0cwbFEwU1YyTjRVTExucEdScGF2dXQrbWNKOGVVekdUaFlhM1VrSEZJVjZtbFovM2JhelRvMHRPOFFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzI5NzI2CWZpbGU6RmF0b3JhXzEuMC41X3g2NC1zZXR1cC5leGUKRVNEdUFJUjBsK01VbW1zTFBzdWNJcTl6aStUcnhrZGw2RGpXdGJ6T0JqK05kZ0NUMzgzc2VrQTFLL1E0T3Y2SXhINTlFcDdQbkFSSEczWlNNMmtnQmc9PQo=",
+      "url": "https://github.com/BegoTools/BegoTools-Fatora-Releases/releases/download/v1.0.5/Fatora_1.0.5_x64-setup.exe"
     }
   }
 }
