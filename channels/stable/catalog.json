@@ -2,10 +2,57 @@
   "schemaVersion": 1,
   "product": "fatora",
   "channel": "stable",
-  "generatedAtUtc": "2026-12-02T22:47:12.005Z",
+  "generatedAtUtc": "2026-12-03T02:32:46.533Z",
   "supportUrl": "https://t.me/ahmed_mabrouk10",
   "supportContact": "ahmed.mabrouk.dev@gmail.com | Telegram: @ahmed_mabrouk10",
   "releases": [
+    {
+      "version": "1.0.2",
+      "commitSha": "a5dfec8bb70e1d916aa19f00ba11e1d1ce5cd432",
+      "platform": "windows",
+      "arch": "x86_64",
+      "channel": "stable",
+      "status": "available",
+      "publishedAtUtc": "2026-12-03T02:32:46.533Z",
+      "updateType": "normal",
+      "minCompatibleVersion": null,
+      "deadlineUtc": null,
+      "notes": {
+        "ar": {
+          "title": "تحديث دردشة الدعم الفني، المساعد الذكي متعدد النماذج، والنسخ الاحتياطي عند الإغلاق",
+          "features": [
+            "إضافة محادثة دعم فني مباشرة داخل التطبيق مع مزامنة البريد وحدود استخدام آمنة",
+            "دعم أكثر من مزود ذكاء اصطناعي وإضافة رفع الصور ولقطات الشاشة للمساعد الذكي",
+            "تفعيل إنشاء وتصدير التقارير وإضافة الأصناف عبر المساعد الذكي مع تدريب شامل على نظام Fatora",
+            "إضافة نافذة تذكير بالنسخ الاحتياطي المحلي لمدة 60 ثانية قبل إغلاق التطبيق"
+          ],
+          "fixes": [
+            "استبدال جميع عبارات صاحب/مالك التطبيق بعبارة الدعم الفني في كامل الواجهة",
+            "إخفاء إعدادات مفاتيح الذكاء الاصطناعي عن المستخدمين وتعزيز أمان المساعد الذكي لمنع تعديل السجلات الموجودة"
+          ]
+        },
+        "en": {
+          "title": "Live Support Chat, Multi-Provider AI Assistant & Close Backup Reminder",
+          "features": [
+            "Added live in-app Technical Support chat with email sync and rate limits",
+            "Multi-provider AI Assistant with screenshot/image upload support",
+            "Live Excel report generation, smart item creation, and full Fatora knowledge base",
+            "Added 60-second local database backup reminder modal on app close"
+          ],
+          "fixes": [
+            "Unified all support labels to Technical Support across the application",
+            "Restricted AI provider settings to platform administration and hardened AI actions against modifying existing records"
+          ]
+        }
+      },
+      "artifact": {
+        "fileName": "Fatora_1.0.2_x64-setup.exe",
+        "url": "https://github.com/BegoTools/BegoTools-Fatora-Releases/releases/download/v1.0.2/Fatora_1.0.2_x64-setup.exe",
+        "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWW5DTHFTbThYZ2dhRWZ6eDJJYjRNQ3VpRGYzRWVUYkhxUStURk56RzBtVFBsSHhKaEVwQjg0cGRLWC9YN2pOQ2dBdlQ1ZE80MFFoZjNpN0xFaWdtMGxISWVKYXIxa2dvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjY1MTYwCWZpbGU6RmF0b3JhXzEuMC4yX3g2NC1zZXR1cC5leGUKZXVYTVRrbTFkdDNpUThmR2tVSUxkK2hpWUdKSStsc01FSDZrYkQ4cmxaMFEyd1AzZG9paHp5bkEzYkVad1h3U0xkdk45OHF6dHVFOFhDTUlUT1A5Q3c9PQo=",
+        "sha256": "4174f976a3fdbf6469ee8c531e8aac3044299e399c3dc4bc66a634400a9ca5dd",
+        "sizeBytes": 5153575
+      }
+    },
     {
       "version": "1.0.1",
       "commitSha": "38b7c572b6dc8b3465fe5c103131a387374a593b",

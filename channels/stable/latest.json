@@ -1,11 +1,11 @@
 {
-  "version": "1.0.1",
-  "notes": "Support Channels & Updater Improvements / تحديث قنوات الدعم والتواصل المباشر",
-  "pub_date": "2026-12-02T22:47:12.005Z",
+  "version": "1.0.2",
+  "notes": "Live Support Chat, Multi-Provider AI Assistant & Close Backup Reminder / تحديث دردشة الدعم الفني، المساعد الذكي متعدد النماذج، والنسخ الاحتياطي عند الإغلاق",
+  "pub_date": "2026-12-03T02:32:46.533Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWW5DTHFTbThYZ3EvN0k2VGhET3praUlvUFZDOXFleUh4OTl0c2MwSmxSbzgyK0dmTTltVDZtK0RsRHBPRm44TFVrNk92dURtL2FNUUFGZ1Q5VHZBd3loaXVyRGJxbXdnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjUxNjI2CWZpbGU6RmF0b3JhXzEuMC4xX3g2NC1zZXR1cC5leGUKME84WlhsbmFKVnFaajRSanc5VStWcms3QXdRODJhZ3ZoV0owM3R3NWx6L1I3OHBLT3B2N0trMjN1bi9USDArYkE2ZjJ1UUg4T1JJZU1SbFFLVGlDREE9PQo=",
-      "url": "https://github.com/BegoTools/BegoTools-Fatora-Releases/releases/download/v1.0.1/Fatora_1.0.1_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWW5DTHFTbThYZ2dhRWZ6eDJJYjRNQ3VpRGYzRWVUYkhxUStURk56RzBtVFBsSHhKaEVwQjg0cGRLWC9YN2pOQ2dBdlQ1ZE80MFFoZjNpN0xFaWdtMGxISWVKYXIxa2dvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjY1MTYwCWZpbGU6RmF0b3JhXzEuMC4yX3g2NC1zZXR1cC5leGUKZXVYTVRrbTFkdDNpUThmR2tVSUxkK2hpWUdKSStsc01FSDZrYkQ4cmxaMFEyd1AzZG9paHp5bkEzYkVad1h3U0xkdk45OHF6dHVFOFhDTUlUT1A5Q3c9PQo=",
+      "url": "https://github.com/BegoTools/BegoTools-Fatora-Releases/releases/download/v1.0.2/Fatora_1.0.2_x64-setup.exe"
     }
   }
 }
