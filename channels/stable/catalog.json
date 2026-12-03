@@ -2,10 +2,55 @@
   "schemaVersion": 1,
   "product": "fatora",
   "channel": "stable",
-  "generatedAtUtc": "2026-12-03T19:04:41.208Z",
+  "generatedAtUtc": "2026-12-03T19:57:39.511Z",
   "supportUrl": "https://t.me/ahmed_mabrouk10",
   "supportContact": "ahmed.mabrouk.dev@gmail.com | Telegram: @ahmed_mabrouk10",
   "releases": [
+    {
+      "version": "1.0.4",
+      "commitSha": "08838e2cceb99f2e82163c80967d11c59e102878",
+      "platform": "windows",
+      "arch": "x86_64",
+      "channel": "stable",
+      "status": "available",
+      "publishedAtUtc": "2026-12-03T19:57:39.511Z",
+      "updateType": "normal",
+      "minCompatibleVersion": null,
+      "deadlineUtc": null,
+      "notes": {
+        "ar": {
+          "title": "تحديث نظام التراخيص السحابي، تفعيل الفرق بالكامل، وإشعارات التحديث الفورية",
+          "features": [
+            "دعم أكواد التفعيل السريعة (FTR-XXXX-XXXX-XXXX) وتفعيل الفريق بالكامل بمفتاح واحد يُزامَن تلقائيًا لجميع أجهزة الموظفين",
+            "دعم مفاتيح التفعيل مدى الحياة مع إظهار معرّف الفريق وبصمة الجهاز بسهولة في الإعدادات",
+            "فتح نافذة إشعار التحديث الجديد تلقائيًا مع فحص دوري وتجاوز الكاش لوصول التحديثات فور صدورها"
+          ],
+          "fixes": [
+            "إضافة رسائل حالة فورية وواضحة داخل بطاقة تفعيل الترخيص مع استخراج تلقائي للكود عند لصق رسالة كاملة",
+            "تحسين توافق ومزامنة حالة الترخيص والتحديثات دون التأثير على العمل أوفلاين"
+          ]
+        },
+        "en": {
+          "title": "Cloud Licensing, Team-Wide Lifetime Activation & Instant Update Alerts",
+          "features": [
+            "Added short activation codes (FTR-XXXX-XXXX-XXXX) and team-wide licenses synced automatically across all team devices",
+            "Added lifetime license support with copyable Device Fingerprint and Team ID in Settings",
+            "Automatic What's New update modal, periodic background checks, and CDN cache-busting for faster release delivery"
+          ],
+          "fixes": [
+            "Added prominent inline error and success alerts in License Settings plus smart key extraction when pasting full messages",
+            "Hardened offline-safe license sync and update discovery"
+          ]
+        }
+      },
+      "artifact": {
+        "fileName": "Fatora_1.0.4_x64-setup.exe",
+        "url": "https://github.com/BegoTools/BegoTools-Fatora-Releases/releases/download/v1.0.4/Fatora_1.0.4_x64-setup.exe",
+        "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWW5DTHFTbThYZ3VsamdkbHo1cmlCZXlxS0R2d0N1Rk0ycnF1SHpmV09ha0tpZGEwVGYxazZTSGc4WkE5VUdNSWxERXRrTGQxd1pxYjdHMERMOURqMWpMRCtHZENWT0FnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzI3ODUzCWZpbGU6RmF0b3JhXzEuMC40X3g2NC1zZXR1cC5leGUKM1VMZEtuZ1BEczByejBQbEVxT3grRWpvMEtvWGVNVkJiRnZWb1U0eHI4UHA3RUV6d3k5U2Q3anBsY28yQnRLUTRmUWpHSWtSRC9LbFpUaEhVRW1tQUE9PQo=",
+        "sha256": "94ed441d7ff0694bbe77fd45a3f6676ee0cf05f15921dff16a398c7ec65e8e4b",
+        "sizeBytes": 5173613
+      }
+    },
     {
       "version": "1.0.3",
       "commitSha": "ea8179897c4550bae7608c95f906b2eea1f64891",

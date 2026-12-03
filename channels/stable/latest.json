@@ -1,11 +1,11 @@
 {
-  "version": "1.0.3",
-  "notes": "Advanced Accounting, Full VAT Engine, Supplier Statements & Licensing / تحديث المحاسبة المتقدمة، ضريبة القيمة المضافة، كشف حساب الموردين، والترخيص",
-  "pub_date": "2026-12-03T19:04:41.208Z",
+  "version": "1.0.4",
+  "notes": "Cloud Licensing, Team-Wide Lifetime Activation & Instant Update Alerts / تحديث نظام التراخيص السحابي، تفعيل الفرق بالكامل، وإشعارات التحديث الفورية",
+  "pub_date": "2026-12-03T19:57:39.511Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWW5DTHFTbThYZ3BzVnRkaFhCS2x1NGtVTDNndzN6aS9IM1crMTZOc1dqMGxUL2Q0djVkdkFhcS8rTktZdGNUZTZobVNmcUNRL1E3eURNRHVGeDlqNmNRTHBXbjlOWHdFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzI0Njc2CWZpbGU6RmF0b3JhXzEuMC4zX3g2NC1zZXR1cC5leGUKak9mOWgxVVZUdHo1VWErQlVISTZKb084K3haQWlVK0ZHM2g2VWR0VWlsSU91Z1NnLzNCc1JtbnhyRmtESklmS2I2S2RZbUVqR0R1QURRT0VtaC9KQVE9PQo=",
-      "url": "https://github.com/BegoTools/BegoTools-Fatora-Releases/releases/download/v1.0.3/Fatora_1.0.3_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWW5DTHFTbThYZ3VsamdkbHo1cmlCZXlxS0R2d0N1Rk0ycnF1SHpmV09ha0tpZGEwVGYxazZTSGc4WkE5VUdNSWxERXRrTGQxd1pxYjdHMERMOURqMWpMRCtHZENWT0FnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzI3ODUzCWZpbGU6RmF0b3JhXzEuMC40X3g2NC1zZXR1cC5leGUKM1VMZEtuZ1BEczByejBQbEVxT3grRWpvMEtvWGVNVkJiRnZWb1U0eHI4UHA3RUV6d3k5U2Q3anBsY28yQnRLUTRmUWpHSWtSRC9LbFpUaEhVRW1tQUE9PQo=",
+      "url": "https://github.com/BegoTools/BegoTools-Fatora-Releases/releases/download/v1.0.4/Fatora_1.0.4_x64-setup.exe"
     }
   }
 }
