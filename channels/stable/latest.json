@@ -1,11 +1,11 @@
 {
-  "version": "1.0.5",
-  "notes": "Universal AI File Uploads & Reliable Company Database Reset / دعم رفع جميع الملفات للمساعد الذكي وإصلاح تصفير بيانات الشركة بالكامل",
-  "pub_date": "2026-12-03T20:29:02.678Z",
+  "version": "1.0.6",
+  "notes": "Multi-Device Cloud Sync Reliability & Stale Update Banner Fix / إصلاح المزامنة السحابية متعددة الأجهزة وإزالة إشعارات التحديث القديمة",
+  "pub_date": "2026-12-04T02:51:20.925Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWW5DTHFTbThYZ3FhMUFVK1d1Z2lYbEtMZHBlenYxL3RzWkFkb0cwbFEwU1YyTjRVTExucEdScGF2dXQrbWNKOGVVekdUaFlhM1VrSEZJVjZtbFovM2JhelRvMHRPOFFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzI5NzI2CWZpbGU6RmF0b3JhXzEuMC41X3g2NC1zZXR1cC5leGUKRVNEdUFJUjBsK01VbW1zTFBzdWNJcTl6aStUcnhrZGw2RGpXdGJ6T0JqK05kZ0NUMzgzc2VrQTFLL1E0T3Y2SXhINTlFcDdQbkFSSEczWlNNMmtnQmc9PQo=",
-      "url": "https://github.com/BegoTools/BegoTools-Fatora-Releases/releases/download/v1.0.5/Fatora_1.0.5_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWW5DTHFTbThYZ290OS9NZjR2ckhQRzhEN1dsclVxaGhLZkVEQ213M2lpczlqRXJacFZhY1FuSThzb0FPSVh6bE5CbnJKNWExR05CMjFxT0puQnplcW1yQk0rcTFac3c4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzUyNjYzCWZpbGU6RmF0b3JhXzEuMC42X3g2NC1zZXR1cC5leGUKWWpWa29aQXl5amYwQVZFYmFzeENuYVBoYUpZVHZjdkhiaHVJc0t2YkZQenpTaGhjdU5MM2x2S3M2SzBYMWRVN3ZrVHkxNEMyT0dSVUc5RVZ1aHBzQ3c9PQo=",
+      "url": "https://github.com/BegoTools/BegoTools-Fatora-Releases/releases/download/v1.0.6/Fatora_1.0.6_x64-setup.exe"
     }
   }
 }

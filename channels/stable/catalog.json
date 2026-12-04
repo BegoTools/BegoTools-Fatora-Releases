@@ -2,10 +2,55 @@
   "schemaVersion": 1,
   "product": "fatora",
   "channel": "stable",
-  "generatedAtUtc": "2026-12-03T20:29:02.678Z",
+  "generatedAtUtc": "2026-12-04T02:51:20.925Z",
   "supportUrl": "https://t.me/ahmed_mabrouk10",
   "supportContact": "ahmed.mabrouk.dev@gmail.com | Telegram: @ahmed_mabrouk10",
   "releases": [
+    {
+      "version": "1.0.6",
+      "commitSha": "93f2ebd9924885fb8865b97caa0b31d14c70e7a2",
+      "platform": "windows",
+      "arch": "x86_64",
+      "channel": "stable",
+      "status": "available",
+      "publishedAtUtc": "2026-12-04T02:51:20.925Z",
+      "updateType": "normal",
+      "minCompatibleVersion": null,
+      "deadlineUtc": null,
+      "notes": {
+        "ar": {
+          "title": "إصلاح المزامنة السحابية متعددة الأجهزة وإزالة إشعارات التحديث القديمة",
+          "features": [
+            "سحب تلقائي لآخر بيانات الشركة من السحابة عند العودة لنافذة التطبيق أو عودة الاتصال",
+            "تحويل شارة المزامنة في الشريط العلوي إلى زر تفاعلي للتحديث الفوري وحل تعارضات المزامنة باختيار نسخة السحابة أو الجهاز"
+          ],
+          "fixes": [
+            "إصلاح تعلّق الأجهزة على نسخة محلية قديمة عند فتح نفس الحساب من جهاز آخر مع تعافٍ تلقائي فوري لبيانات السحابة",
+            "إزالة الكتابة غير الضرورية عند إغلاق النافذة (beforeunload)",
+            "إصلاح بقاء إشعار التحديث القديم (1.0.2 إلى 1.0.3) على الإصدارات الأحدث عبر مقارنة SemVer وتنظيف قاعدة IndexedDB القديمة"
+          ]
+        },
+        "en": {
+          "title": "Multi-Device Cloud Sync Reliability & Stale Update Banner Fix",
+          "features": [
+            "Automatic cloud refresh on window focus and reconnect",
+            "Clickable top-bar Sync badge for manual cloud refresh plus an interactive Sync Conflict resolution modal to choose cloud or local data"
+          ],
+          "fixes": [
+            "Fixed devices getting stuck on stale local cache across multi-device logins with automatic cloud recovery",
+            "Removed redundant beforeunload saveState that left stale dirty flags",
+            "Fixed stale update recovery banner reappearing on newer versions via SemVer comparison and legacy IndexedDB cleanup"
+          ]
+        }
+      },
+      "artifact": {
+        "fileName": "Fatora_1.0.6_x64-setup.exe",
+        "url": "https://github.com/BegoTools/BegoTools-Fatora-Releases/releases/download/v1.0.6/Fatora_1.0.6_x64-setup.exe",
+        "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWW5DTHFTbThYZ290OS9NZjR2ckhQRzhEN1dsclVxaGhLZkVEQ213M2lpczlqRXJacFZhY1FuSThzb0FPSVh6bE5CbnJKNWExR05CMjFxT0puQnplcW1yQk0rcTFac3c4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzUyNjYzCWZpbGU6RmF0b3JhXzEuMC42X3g2NC1zZXR1cC5leGUKWWpWa29aQXl5amYwQVZFYmFzeENuYVBoYUpZVHZjdkhiaHVJc0t2YkZQenpTaGhjdU5MM2x2S3M2SzBYMWRVN3ZrVHkxNEMyT0dSVUc5RVZ1aHBzQ3c9PQo=",
+        "sha256": "c4dd653e30c9553cf4f3453eac6d06efbddebb3af35f4d936a2d393cde5ad872",
+        "sizeBytes": 5207965
+      }
+    },
     {
       "version": "1.0.5",
       "commitSha": "dfb06e2bb4500ff5a4d2f6438d40022b73e09af9",
