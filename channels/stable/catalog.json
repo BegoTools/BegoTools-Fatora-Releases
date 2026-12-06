@@ -2,10 +2,57 @@
   "schemaVersion": 1,
   "product": "fatora",
   "channel": "stable",
-  "generatedAtUtc": "2026-12-04T02:51:20.925Z",
+  "generatedAtUtc": "2026-12-06T23:03:05.707Z",
   "supportUrl": "https://t.me/ahmed_mabrouk10",
   "supportContact": "ahmed.mabrouk.dev@gmail.com | Telegram: @ahmed_mabrouk10",
   "releases": [
+    {
+      "version": "1.0.7",
+      "commitSha": "7d6164308527f19b143e6e87e229b6888b4f4aab",
+      "platform": "windows",
+      "arch": "x86_64",
+      "channel": "stable",
+      "status": "available",
+      "publishedAtUtc": "2026-12-06T23:03:05.707Z",
+      "updateType": "normal",
+      "minCompatibleVersion": null,
+      "deadlineUtc": null,
+      "notes": {
+        "ar": {
+          "title": "تحديث الأمان الشامل، تزامن الكاشير المتعدد، ومطابقة الحسابات والضرائب",
+          "features": [
+            "فحص الصلاحيات وتصفية البيانات الحساسة على الخادم عبر Supabase RPC مع حد أقصى لخصم الكاشير واعتماد المدير",
+            "كشف التعارض الفوري عند البيع المتزامن وإعادة ترحيل المبيعات بأرقام تسلسلية جديدة",
+            "فصل سندات رأس المال والمسحوبات الشخصية عن المصروفات ومعاينة كاملة للاستيراد والتسعير الجماعي"
+          ],
+          "fixes": [
+            "حفظ فوري للخزينة وتحصيلات العملاء وجرد النقدية على السحابة",
+            "توحيد ضريبة الاستبدال وتحديث حالة الفاتورة الأصلية بعد المرتجع والاستبدال",
+            "تطابق صافي ربح قائمة الدخل مع الميزانية العمومية ودقة التقريب الضريبي وعرض وطباعة الفواتير وعمل التطبيق دون اتصال"
+          ]
+        },
+        "en": {
+          "title": "Server-Side RBAC, Multi-Register Sync Merge & Full Accounting Parity",
+          "features": [
+            "Server-side RBAC and sensitive-field redaction via Supabase RPC plus configurable cashier discount limits and manager override",
+            "Optimistic concurrency detection across registers with one-click sales replay merge",
+            "Dedicated Owner Capital/Drawing equity vouchers and full CSV/Excel import & bulk price validation previews"
+          ],
+          "fixes": [
+            "Immediate durable + cloud persistence for treasury vouchers, customer receipts, and cash audits",
+            "Symmetric exchange VAT calculation and automatic original-invoice return status updates",
+            "Exact P&L vs Balance Sheet parity, bucket-level VAT rounding, cleaner wrapped invoice printing, and offline font/update hygiene"
+          ]
+        }
+      },
+      "artifact": {
+        "fileName": "Fatora_1.0.7_x64-setup.exe",
+        "url": "https://github.com/BegoTools/BegoTools-Fatora-Releases/releases/download/v1.0.7/Fatora_1.0.7_x64-setup.exe",
+        "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWW5DTHFTbThYZ3FtdG9hMDUySGJzVUtOaDhPSHp0SlQ2QVAwbDV0UmtXN3FpYnVGQXJiMnorcllndTF4d1BHL3R3TDN2ZkJnVDlJblNRTTF5TUtqZzF4bkxsK3lGK3dBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTk4MTc5CWZpbGU6RmF0b3JhXzEuMC43X3g2NC1zZXR1cC5leGUKem9ybHlPSjNEamwrY2x2MS91WDJqblpKUTNhZllaZ1BBT29rWnF6Y0M1RE54ZktYazlHelFLVmwvQmh3M3RvcnFwdDlBakhZc1ZxbkdVdklxUXBhQWc9PQo=",
+        "sha256": "829ad033158c1b76c1c00888ecebb77f6495baad40c3dafb94f383920aafad20",
+        "sizeBytes": 5227600
+      }
+    },
     {
       "version": "1.0.6",
       "commitSha": "93f2ebd9924885fb8865b97caa0b31d14c70e7a2",
