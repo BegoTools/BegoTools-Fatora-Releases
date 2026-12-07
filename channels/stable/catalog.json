@@ -2,10 +2,57 @@
   "schemaVersion": 1,
   "product": "fatora",
   "channel": "stable",
-  "generatedAtUtc": "2026-12-07T00:14:52.530Z",
+  "generatedAtUtc": "2026-12-07T21:30:24.833Z",
   "supportUrl": "https://t.me/ahmed_mabrouk10",
   "supportContact": "ahmed.mabrouk.dev@gmail.com | Telegram: @ahmed_mabrouk10",
   "releases": [
+    {
+      "version": "1.0.9",
+      "commitSha": "c391770cddfa35be15a83b715196b6990be92d54",
+      "platform": "windows",
+      "arch": "x86_64",
+      "channel": "stable",
+      "status": "available",
+      "publishedAtUtc": "2026-12-07T21:30:24.833Z",
+      "updateType": "normal",
+      "minCompatibleVersion": null,
+      "deadlineUtc": null,
+      "notes": {
+        "ar": {
+          "title": "مزامنة سحابية آمنة + قطاع الصيدليات وإدارة المخازن والفروع",
+          "features": [
+            "إضافة قطاع الصيدليات والمستلزمات الطبية مع تتبع أرقام التشغيلات وتواريخ الانتهاء وتنبيهات الصلاحية",
+            "واجهات متكاملة لإدارة المخازن والتحويلات والجرد والفئات والوحدات وإدارة الفروع",
+            "ترقية مصمم الفواتير بصفوف الضريبة والرقم الضريبي وتنسيق الهاتف والعنوان"
+          ],
+          "fixes": [
+            "إلغاء تعارض المزامنة الوهمي في الخزنة وسندات العملاء وجرد الخزنة عبر طابور مزامنة تسلسلي موحد",
+            "منع الاستبدال بأصناف رصيدها صفر ومزامنة صافي الفواتير وحالتها وطباعتها بعد الاستبدال والمرتجع",
+            "فصل حركات حقوق الملكية عن مؤشرات السيولة وإصلاح الدفع المقسم وتأمين تصدير التكلفة ومسح الكاش المحلي عند تسجيل الخروج"
+          ]
+        },
+        "en": {
+          "title": "Serialized Cloud Sync + Pharmacy Expiry Tracking & Warehouse/Branch Management",
+          "features": [
+            "Added Pharmacy sector profile with batch number, expiry date tracking, and expiring stock alerts/reports",
+            "Added full UI for Warehouses, Stock Transfers, Stock Counts, Categories/Units, and Branches",
+            "Upgraded invoice designer template with Tax ID, VAT row, and non-wrapping contact footer"
+          ],
+          "fixes": [
+            "Eliminated false sync conflicts in Treasury, Customers, and Cash Audit via a serialized sync queue",
+            "Blocked zero-stock exchange replacements and synced post-exchange invoice balances, statuses, and printouts",
+            "Excluded owner equity movements from cash-flow KPIs, fixed split-tender cash change, gated cost exports by role, and cleared tenant cache on logout"
+          ]
+        }
+      },
+      "artifact": {
+        "fileName": "Fatora_1.0.9_x64-setup.exe",
+        "url": "https://github.com/BegoTools/BegoTools-Fatora-Releases/releases/download/v1.0.9/Fatora_1.0.9_x64-setup.exe",
+        "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWW5DTHFTbThYZ3VwVG4zSzh6bUJqNUZUQ0lMRWM5ZFFBcHpLQUtYSkFuNHJpZ0dvaW5CR2ZFejNqMmN0QXFzb29kVmRwTHIrd3NXTzhwUTFrRTl0T0orK0k3Z3ZwTnc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Njc5MDE5CWZpbGU6RmF0b3JhXzEuMC45X3g2NC1zZXR1cC5leGUKQzUyMU82SDZLVVAxSEJYeW9TZ1JuVU96djRmcjA4QXdWVytpN3phRFVKdzJtVyt0d3JiR0lSTHJ5elpNN3EzSjhVYW1WS0ZiZFp4QnRkcU5manhFQ1E9PQo=",
+        "sha256": "69970af4a78197c955989fba7ab10371a3357b74ff5446d62b4599643bac0d85",
+        "sizeBytes": 5243348
+      }
+    },
     {
       "version": "1.0.8",
       "commitSha": "8f62dbd91b1838c6dfb1a53414ea35742551ca4d",
