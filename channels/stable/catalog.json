@@ -2,10 +2,57 @@
   "schemaVersion": 1,
   "product": "fatora",
   "channel": "stable",
-  "generatedAtUtc": "2026-12-06T23:03:05.707Z",
+  "generatedAtUtc": "2026-12-07T00:14:52.530Z",
   "supportUrl": "https://t.me/ahmed_mabrouk10",
   "supportContact": "ahmed.mabrouk.dev@gmail.com | Telegram: @ahmed_mabrouk10",
   "releases": [
+    {
+      "version": "1.0.8",
+      "commitSha": "8f62dbd91b1838c6dfb1a53414ea35742551ca4d",
+      "platform": "windows",
+      "arch": "x86_64",
+      "channel": "stable",
+      "status": "available",
+      "publishedAtUtc": "2026-12-07T00:14:52.530Z",
+      "updateType": "normal",
+      "minCompatibleVersion": null,
+      "deadlineUtc": null,
+      "notes": {
+        "ar": {
+          "title": "دقة الحسابات والضرائب بالقروش + دليل الاستخدام العربي المصوّر",
+          "features": [
+            "إضافة دليل استخدام عربي مصوّر ومختصر جاهز للطباعة والتوزيع على المحلات (PDF وHTML)",
+            "توحيد معادلات التقريب المالي round2/round6 في كل الشاشات والتقارير",
+            "اختبارات آلية شاملة لدقة القروش والضرائب والمرتجعات الجزئية"
+          ],
+          "fixes": [
+            "إصلاح فروق نصف القرش العائمة IEEE-754 ومطابقة ضريبة القيمة المضافة الشاملة للفواتير متعددة الأصناف",
+            "احتساب سندات سداد الموردين والفواتير المعكوسة في كشف حساب المورد وتضمين إشعارات الدائن والمدين في ملخص الضريبة",
+            "تثبيت أسماء حسابات الذمم في ميزان المراجعة وضبط بواقي المرتجعات الجزئية وعزل أرصدة مرتجع العميل النقدي ومنع تعديل الرواتب المعتمدة"
+          ]
+        },
+        "en": {
+          "title": "Exact Piaster Accounting & VAT Precision + Illustrated Arabic User Guide",
+          "features": [
+            "Added printable illustrated Arabic user guide (PDF & HTML) for store onboarding",
+            "Unified round2/round6 monetary precision across all screens and financial reports",
+            "Comprehensive automated regression suite for piaster rounding, VAT, and partial returns"
+          ],
+          "fixes": [
+            "Eliminated IEEE-754 half-cent rounding drift and added symmetrical VAT reconciliation for VAT-inclusive multi-line invoices",
+            "Included treasury supplier payments and reversed purchases in supplier statements plus credit/debit notes in VAT summaries",
+            "Standardized AR/AP control account names in Trial Balance, allocated final partial-return residuals, isolated walk-in unrefunded credits, and locked approved payroll edits"
+          ]
+        }
+      },
+      "artifact": {
+        "fileName": "Fatora_1.0.8_x64-setup.exe",
+        "url": "https://github.com/BegoTools/BegoTools-Fatora-Releases/releases/download/v1.0.8/Fatora_1.0.8_x64-setup.exe",
+        "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWW5DTHFTbThYZ2lvTnl4QzNiUmkvSXFJZHF4L0ZHME51TWdQaEhwLzdxSUxYREhGT3QyWkxtaXdmbWY4YzJSZkVkU3lSQTIydjkwRCtqblNIOFI2SXAybDdNQVpYU0E4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjAyNDgzCWZpbGU6RmF0b3JhXzEuMC44X3g2NC1zZXR1cC5leGUKd3RuOVdKc2JLSWNwbWxaMDRWa3RDSC9HbU5wSys0cnJORkp2MFJxU295MU1VOFhzMnBJYXArWjNJR2RaU2dERTBqS1daUklHcDV0Skcvc1R2WEw3RHc9PQo=",
+        "sha256": "c026460862183ebf33646be4f592b409ab6bcc92bae41e61ccb72b08f9966c8c",
+        "sizeBytes": 5230889
+      }
+    },
     {
       "version": "1.0.7",
       "commitSha": "7d6164308527f19b143e6e87e229b6888b4f4aab",

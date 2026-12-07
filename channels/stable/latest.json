@@ -1,11 +1,11 @@
 {
-  "version": "1.0.7",
-  "notes": "Server-Side RBAC, Multi-Register Sync Merge & Full Accounting Parity / تحديث الأمان الشامل، تزامن الكاشير المتعدد، ومطابقة الحسابات والضرائب",
-  "pub_date": "2026-12-06T23:03:05.707Z",
+  "version": "1.0.8",
+  "notes": "Exact Piaster Accounting & VAT Precision + Illustrated Arabic User Guide / دقة الحسابات والضرائب بالقروش + دليل الاستخدام العربي المصوّر",
+  "pub_date": "2026-12-07T00:14:52.530Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWW5DTHFTbThYZ3FtdG9hMDUySGJzVUtOaDhPSHp0SlQ2QVAwbDV0UmtXN3FpYnVGQXJiMnorcllndTF4d1BHL3R3TDN2ZkJnVDlJblNRTTF5TUtqZzF4bkxsK3lGK3dBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTk4MTc5CWZpbGU6RmF0b3JhXzEuMC43X3g2NC1zZXR1cC5leGUKem9ybHlPSjNEamwrY2x2MS91WDJqblpKUTNhZllaZ1BBT29rWnF6Y0M1RE54ZktYazlHelFLVmwvQmh3M3RvcnFwdDlBakhZc1ZxbkdVdklxUXBhQWc9PQo=",
-      "url": "https://github.com/BegoTools/BegoTools-Fatora-Releases/releases/download/v1.0.7/Fatora_1.0.7_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWW5DTHFTbThYZ2lvTnl4QzNiUmkvSXFJZHF4L0ZHME51TWdQaEhwLzdxSUxYREhGT3QyWkxtaXdmbWY4YzJSZkVkU3lSQTIydjkwRCtqblNIOFI2SXAybDdNQVpYU0E4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjAyNDgzCWZpbGU6RmF0b3JhXzEuMC44X3g2NC1zZXR1cC5leGUKd3RuOVdKc2JLSWNwbWxaMDRWa3RDSC9HbU5wSys0cnJORkp2MFJxU295MU1VOFhzMnBJYXArWjNJR2RaU2dERTBqS1daUklHcDV0Skcvc1R2WEw3RHc9PQo=",
+      "url": "https://github.com/BegoTools/BegoTools-Fatora-Releases/releases/download/v1.0.8/Fatora_1.0.8_x64-setup.exe"
     }
   }
 }
