@@ -2,10 +2,53 @@
   "schemaVersion": 1,
   "product": "fatora",
   "channel": "stable",
-  "generatedAtUtc": "2026-12-08T00:33:08.039Z",
+  "generatedAtUtc": "2026-12-08T00:55:48.193Z",
   "supportUrl": "https://t.me/ahmed_mabrouk10",
   "supportContact": "ahmed.mabrouk.dev@gmail.com | Telegram: @ahmed_mabrouk10",
   "releases": [
+    {
+      "version": "1.0.11",
+      "commitSha": "935f5743802f0579b259d7d0628aeddf50280b63",
+      "platform": "windows",
+      "arch": "x86_64",
+      "channel": "stable",
+      "status": "available",
+      "publishedAtUtc": "2026-12-08T00:55:48.193Z",
+      "updateType": "normal",
+      "minCompatibleVersion": null,
+      "deadlineUtc": null,
+      "notes": {
+        "ar": {
+          "title": "تحديث اسم التطبيق إلى Fatora ERP + أيقونة سطح المكتب وإشعارات التحديث التلقائية",
+          "features": [
+            "اعتماد الاسم الرسمي للتطبيق Fatora ERP على سطح المكتب وقائمة ابدأ والمثبّت مع تحديث أيقونة المثبّت والاختصارات تلقائيًا",
+            "تفعيل الفحص التلقائي للتحديثات وعرض إشعار فوري داخل التطبيق وفي جرس الإشعارات والشريط العلوي عند توفر إصدار جديد"
+          ],
+          "fixes": [
+            "إعادة شعار المتجر المخصص إلى مكانه في القائمة الجانبية داخل لوحة التحكم بدلًا من شعار التطبيق",
+            "تحديث اختصارات سطح المكتب وقائمة ابدأ تلقائيًا عند الترقية وتفريغ كاش أيقونات ويندوز فور التثبيت"
+          ]
+        },
+        "en": {
+          "title": "Fatora ERP Rename + Desktop Icon Refresh & Automatic Update Notifications",
+          "features": [
+            "Updated desktop application, installer, and shortcut branding to Fatora ERP with automatic Windows icon cache refresh",
+            "Enabled automatic update checks by default with in-app toast notifications, notification bell alerts, and persistent header indicator"
+          ],
+          "fixes": [
+            "Restored the store logo placeholder in the dashboard sidebar instead of the app icon",
+            "Refreshed Desktop/Start Menu shortcuts and flushed Windows shell icon cache during NSIS install and upgrades"
+          ]
+        }
+      },
+      "artifact": {
+        "fileName": "Fatora_1.0.11_x64-setup.exe",
+        "url": "https://github.com/BegoTools/BegoTools-Fatora-Releases/releases/download/v1.0.11/Fatora_1.0.11_x64-setup.exe",
+        "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWW5DTHFTbThYZ25nbWRRVzZWdUsxQXFaQm13R2Zuend4YS9pcVAybGlhNVQxQytqZ082OGVsb0pmQWZlSHZwcXlYSEQzc29VeWlFVDY3LzVDY2FGSkpUd3RKZlpxY0FRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjkxMzQyCWZpbGU6RmF0b3JhIEVSUF8xLjAuMTFfeDY0LXNldHVwLmV4ZQpBUDl3S3dzSFNBQkZIWTZLTW9sckxkVGhmZ01mc3JqWG1yRytoQmhzYWU4N05kVk1DR3JrYXM3TFhIeEpmUHFzT2Urcys4clQzbGN2amlnNHdZZ21DUT09Cg==",
+        "sha256": "370e960c2ae78f182670229ec519a06392834f7cfdfbd2eba530e0de9cdde8eb",
+        "sizeBytes": 5624984
+      }
+    },
     {
       "version": "1.0.10",
       "commitSha": "0affc811fa77fe2068006e6fda59403bc472e238",
