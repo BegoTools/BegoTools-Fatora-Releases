@@ -1,11 +1,11 @@
 {
-  "version": "1.0.9",
-  "notes": "Serialized Cloud Sync + Pharmacy Expiry Tracking & Warehouse/Branch Management / مزامنة سحابية آمنة + قطاع الصيدليات وإدارة المخازن والفروع",
-  "pub_date": "2026-12-07T21:30:24.833Z",
+  "version": "1.0.10",
+  "notes": "New Fatora ERP Application Logo & Icon Refresh / تحديث شعار وهوية تطبيق Fatora ERP الجديدة",
+  "pub_date": "2026-12-08T00:33:08.039Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWW5DTHFTbThYZ3VwVG4zSzh6bUJqNUZUQ0lMRWM5ZFFBcHpLQUtYSkFuNHJpZ0dvaW5CR2ZFejNqMmN0QXFzb29kVmRwTHIrd3NXTzhwUTFrRTl0T0orK0k3Z3ZwTnc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Njc5MDE5CWZpbGU6RmF0b3JhXzEuMC45X3g2NC1zZXR1cC5leGUKQzUyMU82SDZLVVAxSEJYeW9TZ1JuVU96djRmcjA4QXdWVytpN3phRFVKdzJtVyt0d3JiR0lSTHJ5elpNN3EzSjhVYW1WS0ZiZFp4QnRkcU5manhFQ1E9PQo=",
-      "url": "https://github.com/BegoTools/BegoTools-Fatora-Releases/releases/download/v1.0.9/Fatora_1.0.9_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWW5DTHFTbThYZ2k5Yzd1S2p3V3lsWHJBTG5kTXhZMEg3NktWdlhsS293UktzbExuM2NqcUN4WjJPZFAwcm1NZ3hCdHFwR0tKZnIrVkVPRGlVa3JuemFDekM0MG9aMFFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Njg5OTgzCWZpbGU6RmF0b3JhXzEuMC4xMF94NjQtc2V0dXAuZXhlCkpJSjJoclpLeUJ3RlBmaFZqTTdzN2dRcWg1RGFQZXFUY21maHlldVFpa1BDaytvM3NOdWk4U1RDdlNDUG1tdGNVRktRd2NlbnB2NWE5Qk5YWGsyRUJBPT0K",
+      "url": "https://github.com/BegoTools/BegoTools-Fatora-Releases/releases/download/v1.0.10/Fatora_1.0.10_x64-setup.exe"
     }
   }
 }

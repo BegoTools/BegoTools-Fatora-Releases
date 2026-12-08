@@ -2,10 +2,47 @@
   "schemaVersion": 1,
   "product": "fatora",
   "channel": "stable",
-  "generatedAtUtc": "2026-12-07T21:30:24.833Z",
+  "generatedAtUtc": "2026-12-08T00:33:08.039Z",
   "supportUrl": "https://t.me/ahmed_mabrouk10",
   "supportContact": "ahmed.mabrouk.dev@gmail.com | Telegram: @ahmed_mabrouk10",
   "releases": [
+    {
+      "version": "1.0.10",
+      "commitSha": "0affc811fa77fe2068006e6fda59403bc472e238",
+      "platform": "windows",
+      "arch": "x86_64",
+      "channel": "stable",
+      "status": "available",
+      "publishedAtUtc": "2026-12-08T00:33:08.039Z",
+      "updateType": "normal",
+      "minCompatibleVersion": null,
+      "deadlineUtc": null,
+      "notes": {
+        "ar": {
+          "title": "تحديث شعار وهوية تطبيق Fatora ERP الجديدة",
+          "features": [
+            "تحديث لوجو تطبيق Fatora ERP الجديد بخلفية شفافة عالية الدقة على جميع المنصات وأيقونة سطح المكتب والمثبّت",
+            "تحسين عرض الشعار في شاشة تسجيل الدخول والقائمة الجانبية وإضافة أيقونة المتصفح (Favicon)"
+          ],
+          "fixes": []
+        },
+        "en": {
+          "title": "New Fatora ERP Application Logo & Icon Refresh",
+          "features": [
+            "Updated the Fatora ERP application logo and icons across desktop, Windows installer, and all platform targets with crisp transparent assets",
+            "Refined logo display on the login screen, default sidebar branding, and web favicon"
+          ],
+          "fixes": []
+        }
+      },
+      "artifact": {
+        "fileName": "Fatora_1.0.10_x64-setup.exe",
+        "url": "https://github.com/BegoTools/BegoTools-Fatora-Releases/releases/download/v1.0.10/Fatora_1.0.10_x64-setup.exe",
+        "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWW5DTHFTbThYZ2k5Yzd1S2p3V3lsWHJBTG5kTXhZMEg3NktWdlhsS293UktzbExuM2NqcUN4WjJPZFAwcm1NZ3hCdHFwR0tKZnIrVkVPRGlVa3JuemFDekM0MG9aMFFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Njg5OTgzCWZpbGU6RmF0b3JhXzEuMC4xMF94NjQtc2V0dXAuZXhlCkpJSjJoclpLeUJ3RlBmaFZqTTdzN2dRcWg1RGFQZXFUY21maHlldVFpa1BDaytvM3NOdWk4U1RDdlNDUG1tdGNVRktRd2NlbnB2NWE5Qk5YWGsyRUJBPT0K",
+        "sha256": "3b8f38101803e09939f9486f06a6ae1c641fe67ce2a3146b2c90ed1271965c62",
+        "sizeBytes": 5213450
+      }
+    },
     {
       "version": "1.0.9",
       "commitSha": "c391770cddfa35be15a83b715196b6990be92d54",
