@@ -2,10 +2,55 @@
   "schemaVersion": 1,
   "product": "fatora",
   "channel": "stable",
-  "generatedAtUtc": "2026-12-14T03:32:36.412Z",
+  "generatedAtUtc": "2026-12-14T04:01:53.558Z",
   "supportUrl": "https://t.me/ahmed_mabrouk10",
   "supportContact": "ahmed.mabrouk.dev@gmail.com | Telegram: @ahmed_mabrouk10",
   "releases": [
+    {
+      "version": "1.0.13",
+      "commitSha": "9631c5abe4c14737e6d0ed81111e91a18874ebf4",
+      "platform": "windows",
+      "arch": "x86_64",
+      "channel": "stable",
+      "status": "available",
+      "publishedAtUtc": "2026-12-14T04:01:53.558Z",
+      "updateType": "normal",
+      "minCompatibleVersion": null,
+      "deadlineUtc": null,
+      "notes": {
+        "ar": {
+          "title": "مشاركة فواتير البيع عبر رمز QR",
+          "features": [
+            "مشاركة اختيارية من مصمم الفاتورة الموحد",
+            "طباعة الرمز دون اتصال وإتاحة PDF بعد المزامنة والرفع",
+            "إيقاف الرابط من حساب المالك"
+          ],
+          "fixes": [
+            "إعادة محاولة رفع النسخة عند عودة الاتصال والتحقق من بصمتها",
+            "فصل رابط الأصل عن البيان المحدّث"
+          ]
+        },
+        "en": {
+          "title": "Share sales invoices by QR code",
+          "features": [
+            "Optional sharing in the A4 designer",
+            "Print the QR offline and open the PDF after sync and upload",
+            "Owners can disable a link"
+          ],
+          "fixes": [
+            "Retry interrupted uploads and verify the original PDF",
+            "Keep the public link off updated statements"
+          ]
+        }
+      },
+      "artifact": {
+        "fileName": "Fatora_1.0.13_x64-setup.exe",
+        "url": "https://github.com/BegoTools/BegoTools-Fatora-Releases/releases/download/v1.0.13/Fatora_1.0.13_x64-setup.exe",
+        "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWW5DTHFTbThYZ2liYk1NMkJ6c1h6U0Q5MjNXTWsxaGhJTlFiaEp3SXI5bFg1WUtHbzd2UnplL1FNY3Vzc1Nlek5aeGRlK0I2Q1J0K0htTVh2Zlc4T1Q5ZUVTdFhtNkFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MjIwOTA2CWZpbGU6RmF0b3JhIEVSUF8xLjAuMTNfeDY0LXNldHVwLmV4ZQptMTdIbHg1T0xzRWZtNEVSV1RPL0xQTHhzOThacHJNUGplanowSExFa2pTS1Jld21tWlBjdklrNTdQZnhyOWpjdVZTem1uakNGeXVZNHR1VE4vMnpDdz09Cg==",
+        "sha256": "f0f3fc1f20c64eeacbf17018561867d557fae7d09d5a7e71f1b9b750e7bbaf80",
+        "sizeBytes": 6322315
+      }
+    },
     {
       "version": "1.0.12",
       "commitSha": "21a44d3a5413c07f50903573385cb0a6419be0f2",
