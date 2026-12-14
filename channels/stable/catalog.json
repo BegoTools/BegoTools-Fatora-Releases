@@ -2,10 +2,53 @@
   "schemaVersion": 1,
   "product": "fatora",
   "channel": "stable",
-  "generatedAtUtc": "2026-12-14T04:01:53.558Z",
+  "generatedAtUtc": "2026-12-14T09:09:09.616Z",
   "supportUrl": "https://t.me/ahmed_mabrouk10",
   "supportContact": "ahmed.mabrouk.dev@gmail.com | Telegram: @ahmed_mabrouk10",
   "releases": [
+    {
+      "version": "1.0.14",
+      "commitSha": "c1f02d24348b3efd8c441a8eed9bda7d535f568f",
+      "platform": "windows",
+      "arch": "x86_64",
+      "channel": "stable",
+      "status": "available",
+      "publishedAtUtc": "2026-12-14T09:09:09.616Z",
+      "updateType": "normal",
+      "minCompatibleVersion": null,
+      "deadlineUtc": null,
+      "notes": {
+        "ar": {
+          "title": "فتح مصمم الفواتير بقالب A4",
+          "features": [
+            "معاينة القوالب القديمة المخصصة على ورقة A4 قبل اعتمادها",
+            "الاحتفاظ بالقالب الجدولي الأصلي للرجوع إليه"
+          ],
+          "fixes": [
+            "إصلاح ظهور الجدول القديم للقالب الافتراضي بعد المزامنة",
+            "احترام اختيار وضع التوافق المحفوظ يدويًا"
+          ]
+        },
+        "en": {
+          "title": "Open the invoice designer in A4",
+          "features": [
+            "Preview older custom layouts on A4 before applying them",
+            "Keep the original grid for later use"
+          ],
+          "fixes": [
+            "Fix the default template reverting to the legacy grid after sync",
+            "Respect explicitly saved compatibility mode"
+          ]
+        }
+      },
+      "artifact": {
+        "fileName": "Fatora_1.0.14_x64-setup.exe",
+        "url": "https://github.com/BegoTools/BegoTools-Fatora-Releases/releases/download/v1.0.14/Fatora_1.0.14_x64-setup.exe",
+        "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWW5DTHFTbThYZ3YzbURsSm0yV3NLOC9ranFOc1FkV3FFVTZKTkZzbHFwRU53MnpwMm1PSUxJUURFdUhCcExISndibzBEUXc4dDEyNGJGLzEveEpMWFplNlhyTnc1SEF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MjM5MzQ0CWZpbGU6RmF0b3JhIEVSUF8xLjAuMTRfeDY0LXNldHVwLmV4ZQpQNndqeGY0RCtqRUNxRGxpZXhFRThXSjdDbTlvN3ZsQldNSzJwbmZZemhwamtBNDJOUEgvYk9mV1dkVlVTMXJhMUp2aG9YQysxenNOKzNUelVmdW9Cdz09Cg==",
+        "sha256": "16f0b4cc1259024a49f56a91906c12aee6d294a661ada90354bdd285abb9f142",
+        "sizeBytes": 6316732
+      }
+    },
     {
       "version": "1.0.13",
       "commitSha": "9631c5abe4c14737e6d0ed81111e91a18874ebf4",

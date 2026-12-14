@@ -1,11 +1,11 @@
 {
-  "version": "1.0.13",
-  "notes": "Share sales invoices by QR code / مشاركة فواتير البيع عبر رمز QR",
-  "pub_date": "2026-12-14T04:01:53.558Z",
+  "version": "1.0.14",
+  "notes": "Open the invoice designer in A4 / فتح مصمم الفواتير بقالب A4",
+  "pub_date": "2026-12-14T09:09:09.616Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWW5DTHFTbThYZ2liYk1NMkJ6c1h6U0Q5MjNXTWsxaGhJTlFiaEp3SXI5bFg1WUtHbzd2UnplL1FNY3Vzc1Nlek5aeGRlK0I2Q1J0K0htTVh2Zlc4T1Q5ZUVTdFhtNkFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MjIwOTA2CWZpbGU6RmF0b3JhIEVSUF8xLjAuMTNfeDY0LXNldHVwLmV4ZQptMTdIbHg1T0xzRWZtNEVSV1RPL0xQTHhzOThacHJNUGplanowSExFa2pTS1Jld21tWlBjdklrNTdQZnhyOWpjdVZTem1uakNGeXVZNHR1VE4vMnpDdz09Cg==",
-      "url": "https://github.com/BegoTools/BegoTools-Fatora-Releases/releases/download/v1.0.13/Fatora_1.0.13_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWW5DTHFTbThYZ3YzbURsSm0yV3NLOC9ranFOc1FkV3FFVTZKTkZzbHFwRU53MnpwMm1PSUxJUURFdUhCcExISndibzBEUXc4dDEyNGJGLzEveEpMWFplNlhyTnc1SEF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MjM5MzQ0CWZpbGU6RmF0b3JhIEVSUF8xLjAuMTRfeDY0LXNldHVwLmV4ZQpQNndqeGY0RCtqRUNxRGxpZXhFRThXSjdDbTlvN3ZsQldNSzJwbmZZemhwamtBNDJOUEgvYk9mV1dkVlVTMXJhMUp2aG9YQysxenNOKzNUelVmdW9Cdz09Cg==",
+      "url": "https://github.com/BegoTools/BegoTools-Fatora-Releases/releases/download/v1.0.14/Fatora_1.0.14_x64-setup.exe"
     }
   }
 }
