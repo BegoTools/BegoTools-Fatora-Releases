@@ -1,11 +1,11 @@
 {
-  "version": "1.0.14",
-  "notes": "Open the invoice designer in A4 / فتح مصمم الفواتير بقالب A4",
-  "pub_date": "2026-12-14T09:09:09.616Z",
+  "version": "1.0.15",
+  "notes": "Invoice printing and startup reliability / تحسين طباعة الفواتير واستقرار التشغيل",
+  "pub_date": "2026-12-15T04:56:06.522Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWW5DTHFTbThYZ3YzbURsSm0yV3NLOC9ranFOc1FkV3FFVTZKTkZzbHFwRU53MnpwMm1PSUxJUURFdUhCcExISndibzBEUXc4dDEyNGJGLzEveEpMWFplNlhyTnc1SEF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MjM5MzQ0CWZpbGU6RmF0b3JhIEVSUF8xLjAuMTRfeDY0LXNldHVwLmV4ZQpQNndqeGY0RCtqRUNxRGxpZXhFRThXSjdDbTlvN3ZsQldNSzJwbmZZemhwamtBNDJOUEgvYk9mV1dkVlVTMXJhMUp2aG9YQysxenNOKzNUelVmdW9Cdz09Cg==",
-      "url": "https://github.com/BegoTools/BegoTools-Fatora-Releases/releases/download/v1.0.14/Fatora_1.0.14_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWW5DTHFTbThYZ3VZZzZPZWoxYXRPMjJNeWIxYXdTZkw3eGM0WjZydHBJMWlnUDU4UDJRRmVTWVorYS9MT2tOc0l1TUlIVzNQeHhWSUNtWGJ6WGRnTExJbmlPQVJLV1FzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzEwNTYwCWZpbGU6RmF0b3JhIEVSUF8xLjAuMTVfeDY0LXNldHVwLmV4ZQpldEc3NjFsZzVINFdWT2hYVEZuWjQ0c2Q3dk5MdWprVDBwWUIvRDlKbGRhUXl3ZkJidUh2cmxvMktBUVE3dllzWlIvdFRJMmdOdDhGbEozZHNDdU5DUT09Cg==",
+      "url": "https://github.com/BegoTools/BegoTools-Fatora-Releases/releases/download/v1.0.15/Fatora_1.0.15_x64-setup.exe"
     }
   }
 }
