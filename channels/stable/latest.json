@@ -1,11 +1,11 @@
 {
-  "version": "1.0.15",
-  "notes": "Invoice printing and startup reliability / تحسين طباعة الفواتير واستقرار التشغيل",
-  "pub_date": "2026-12-15T04:56:06.522Z",
+  "version": "1.0.16",
+  "notes": "Accounting integrity, POS accuracy, cloud sync & inventory import fixes / تحسين دقة المحاسبة ونقطة البيع والمزامنة واستيراد المخزون",
+  "pub_date": "2026-12-19T11:36:02.611Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWW5DTHFTbThYZ3VZZzZPZWoxYXRPMjJNeWIxYXdTZkw3eGM0WjZydHBJMWlnUDU4UDJRRmVTWVorYS9MT2tOc0l1TUlIVzNQeHhWSUNtWGJ6WGRnTExJbmlPQVJLV1FzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzEwNTYwCWZpbGU6RmF0b3JhIEVSUF8xLjAuMTVfeDY0LXNldHVwLmV4ZQpldEc3NjFsZzVINFdWT2hYVEZuWjQ0c2Q3dk5MdWprVDBwWUIvRDlKbGRhUXl3ZkJidUh2cmxvMktBUVE3dllzWlIvdFRJMmdOdDhGbEozZHNDdU5DUT09Cg==",
-      "url": "https://github.com/BegoTools/BegoTools-Fatora-Releases/releases/download/v1.0.15/Fatora_1.0.15_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWW5DTHFTbThYZ2lsZGNBVXVUZHlmSlVxNWNTRFJER04yaUdHUjYxSitHVzlEYXBrY3lXWGMxdlpVWG9IUy9ENWVmSG1xSk9Fa1ZVWnVZMFZFblo5dHE2S3c5R2V4d1FVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NjgwMTUxCWZpbGU6RmF0b3JhIEVSUF8xLjAuMTZfeDY0LXNldHVwLmV4ZQpuVEx2cWlOSHNmL1RQZng0VGhXSEVUU3pINDdvTWpXYlUrLzU2L014aExGMFpWN0R0UG9tazREcWpkUy9WY1pCcy9BaUw2eVhPMTQzOGkwVHRNcG1BUT09Cg==",
+      "url": "https://github.com/BegoTools/BegoTools-Fatora-Releases/releases/download/v1.0.16/Fatora_1.0.16_x64-setup.exe"
     }
   }
 }
